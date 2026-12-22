@@ -1,0 +1,14 @@
+{
+  "name": "rada-mastermind",
+  "description": "Virtual advisory board for hard decisions.",
+  "owner": {
+    "name": "Univentures sp. z o.o."
+  },
+  "plugins": [
+    {
+      "name": "rada-mastermind",
+      "source": "./",
+      "description": "3-6 contrasting perspectives on one hard decision. AI simulation."
+    }
+  ]
+}

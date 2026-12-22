@@ -1,0 +1,22 @@
+{
+  "name": "rada-mastermind",
+  "displayName": "Rada Mastermind",
+  "version": "1.0.0",
+  "description": "Virtual advisory board for hard decisions: 3-6 contrasting perspectives, debate, premortem, one-on-one, your own advisors. Replies in your language. AI simulation, not professional advice. / Wirtualna rada doradcza do trudnych decyzji.",
+  "author": {
+    "name": "Univentures sp. z o.o.",
+    "url": "https://autonomia.life"
+  },
+  "homepage": "https://github.com/lukaszpa01/rada-mastermind",
+  "repository": "https://github.com/lukaszpa01/rada-mastermind",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "advisory-board",
+    "mastermind",
+    "decisions",
+    "premortem",
+    "mentors",
+    "rada-doradcza"
+  ]
+}
